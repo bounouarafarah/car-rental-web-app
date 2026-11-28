@@ -18,11 +18,14 @@ Application web de gestion d'une agence de location de voitures (multi-agences),
 
 | Connexion | Tableau de bord |
 |---|---|
-| ![Connexion](screenshots/login.png) | ![Tableau de bord](screenshots/dashboard.png) |
+|<img width="1366" height="720" alt="dashboard" src="https://github.com/user-attachments/assets/312a7f48-6fcb-43d2-8744-0965b682244c" />| ![<img width="1366" height="720" alt="login" src="https://github.com/user-attachments/assets/61f5ee63-4852-40da-8a1c-b733c29b5f23" />
+
+ |
 
 | Voitures | Locations |
 |---|---|
-| ![Voitures](screenshots/voitures.png) | ![Locations](screenshots/locations.png) |
+| <img width="1366" height="679" alt="locations" src="https://github.com/user-attachments/assets/5a01901f-b82b-4c51-9a1e-6ac6841c3919" />
+| <img width="1366" height="680" alt="voitures" src="https://github.com/user-attachments/assets/2e381145-ae43-469e-b92e-c84f0bc6312e" />) |
 
 ## Technologies
 
@@ -48,8 +51,8 @@ PHP 7.4+ (PDO) · MySQL / MariaDB · HTML / CSS / JavaScript
 
 - `config.php` est ignoré par Git (voir `.gitignore`) : ne publiez jamais vos identifiants.
 - Les comptes de démonstration sont créés par le code : **changez leurs mots de passe** avant toute utilisation réelle.
-<img width="1366" height="720" alt="dashboard" src="https://github.com/user-attachments/assets/312a7f48-6fcb-43d2-8744-0965b682244c" />
-<img width="1366" height="720" alt="login" src="https://github.com/user-attachments/assets/61f5ee63-4852-40da-8a1c-b733c29b5f23" />
+
+
 
 ## Auteure
 
