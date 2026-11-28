@@ -1,3 +1,4 @@
+
 # 🚗 Car Rental Web App
 
 Application web de gestion d'une agence de location de voitures (multi-agences), développée en **PHP** et **MySQL**, dans un seul fichier `index.php`.
@@ -50,4 +51,5 @@ PHP 7.4+ (PDO) · MySQL / MariaDB · HTML / CSS / JavaScript
 
 ## Auteure
 
-**BOUNOUARA Farah**, étudiante à l'ENSTTIC.
+**BOUNOUARA Farah**, étudiante à l'ENSTTIC.<img width="1366" height="679" alt="locations" src="https://github.com/user-attachments/assets/3cc85b6e-07ca-4555-9325-b0fb7166f337" />
+
