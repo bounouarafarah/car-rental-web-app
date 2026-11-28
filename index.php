@@ -2,37 +2,26 @@
 // =============================================
 // CONFIGURATION BASE DE DONNÉES
 // =============================================
-$host = '127.0.0.1';
-$user = 'root';
-$pass = '';
+$host = 'sql208.infinityfree.com';   // <- Hôte MySQL (panneau MySQL Databases)
+$user = 'if0_43558678';              // <- Utilisateur MySQL
+$pass = 'VOTRE_MOT_DE_PASSE';        // <- Mot de passe du compte d'hébergement
 $charset = 'utf8mb4';
-$db_name = 'BOUNOUARA_Farah_agency_system';
+$db_name = 'if0_43558678_agency';      // <- Nom EXACT de la base créée dans le panneau
 
-// Connexion initiale sans base de données spécifiée
+// Connexion directe à la base (InfinityFree interdit CREATE DATABASE)
 try {
-    $pdo = new PDO("mysql:host=$host;charset=$charset", $user, $pass);
+    $pdo = new PDO("mysql:host=$host;dbname=$db_name;charset=$charset", $user, $pass);
     $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 } catch (PDOException $e) {
     die("Erreur de connexion MySQL : " . $e->getMessage());
 }
 
-// Vérifier si la base de données existe
-$database_exists = false;
-try {
-    $pdo->exec("USE `$db_name`");
-    $database_exists = true;
-} catch (PDOException $e) {
-    // La base de données n'existe pas encore
-    $database_exists = false;
-}
+// La base existe déjà : on vérifie seulement si les tables sont créées
+$database_exists = ($pdo->query("SHOW TABLES LIKE 'agencies'")->rowCount() > 0);
 
-// Créer la base de données et les tables si elles n'existent pas
+// Créer les tables si elles n'existent pas
 if (!$database_exists) {
     try {
-        // Créer la base de données
-        $pdo->exec("CREATE DATABASE IF NOT EXISTS `$db_name` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci");
-        $pdo->exec("USE `$db_name`");
-        
         // Création des Tables avec multi-agences
         $tables_sql = [
             "CREATE TABLE IF NOT EXISTS agencies (
