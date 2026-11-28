@@ -1,4 +1,3 @@
-
 # 🚗 Car Rental Web App
 
 Application web de gestion d'une agence de location de voitures (multi-agences), développée en **PHP** et **MySQL**, dans un seul fichier `index.php`.
@@ -16,16 +15,24 @@ Application web de gestion d'une agence de location de voitures (multi-agences),
 
 ## Captures d'écran
 
-| Connexion | Tableau de bord |
-|---|---|
-|<img width="1366" height="720" alt="dashboard" src="https://github.com/user-attachments/assets/312a7f48-6fcb-43d2-8744-0965b682244c" />| ![<img width="1366" height="720" alt="login" src="https://github.com/user-attachments/assets/61f5ee63-4852-40da-8a1c-b733c29b5f23" />
-
- |
-
-| Voitures | Locations |
-|---|---|
-| <img width="1366" height="679" alt="locations" src="https://github.com/user-attachments/assets/5a01901f-b82b-4c51-9a1e-6ac6841c3919" />| !
-[<img width="1366" height="680" alt="voitures" src="https://github.com/user-attachments/assets/2e381145-ae43-469e-b92e-c84f0bc6312e" />) |
+<table>
+  <tr>
+    <th>Connexion</th>
+    <th>Tableau de bord</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/61f5ee63-4852-40da-8a1c-b733c29b5f23" alt="Connexion" width="480"></td>
+    <td><img src="https://github.com/user-attachments/assets/312a7f48-6fcb-43d2-8744-0965b682244c" alt="Tableau de bord" width="480"></td>
+  </tr>
+  <tr>
+    <th>Voitures</th>
+    <th>Locations</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/user-attachments/assets/2e381145-ae43-469e-b92e-c84f0bc6312e" alt="Voitures" width="480"></td>
+    <td><img src="https://github.com/user-attachments/assets/5a01901f-b82b-4c51-9a1e-6ac6841c3919" alt="Locations" width="480"></td>
+  </tr>
+</table>
 
 ## Technologies
 
@@ -52,9 +59,6 @@ PHP 7.4+ (PDO) · MySQL / MariaDB · HTML / CSS / JavaScript
 - `config.php` est ignoré par Git (voir `.gitignore`) : ne publiez jamais vos identifiants.
 - Les comptes de démonstration sont créés par le code : **changez leurs mots de passe** avant toute utilisation réelle.
 
-
-
 ## Auteure
 
 **BOUNOUARA Farah**, étudiante à l'ENSTTIC.
-
