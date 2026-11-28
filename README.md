@@ -24,8 +24,8 @@ Application web de gestion d'une agence de location de voitures (multi-agences),
 
 | Voitures | Locations |
 |---|---|
-| <img width="1366" height="679" alt="locations" src="https://github.com/user-attachments/assets/5a01901f-b82b-4c51-9a1e-6ac6841c3919" />
-| <img width="1366" height="680" alt="voitures" src="https://github.com/user-attachments/assets/2e381145-ae43-469e-b92e-c84f0bc6312e" />) |
+| <img width="1366" height="679" alt="locations" src="https://github.com/user-attachments/assets/5a01901f-b82b-4c51-9a1e-6ac6841c3919" />| !
+[<img width="1366" height="680" alt="voitures" src="https://github.com/user-attachments/assets/2e381145-ae43-469e-b92e-c84f0bc6312e" />) |
 
 ## Technologies
 
