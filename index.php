@@ -2,11 +2,10 @@
 // =============================================
 // CONFIGURATION BASE DE DONNÉES
 // =============================================
-$host = 'sql208.infinityfree.com';   // <- Hôte MySQL (panneau MySQL Databases)
-$user = 'if0_43558678';              // <- Utilisateur MySQL
-$pass = 'VOTRE_MOT_DE_PASSE';        // <- Mot de passe du compte d'hébergement
-$charset = 'utf8mb4';
-$db_name = 'if0_43558678_agency';      // <- Nom EXACT de la base créée dans le panneau
+$host = 'localhost';
+$user = 'root';
+$pass = '';
+$db_name = 'agency_system';
 
 // Connexion directe à la base (InfinityFree interdit CREATE DATABASE)
 try {
