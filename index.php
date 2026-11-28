@@ -2,10 +2,11 @@
 // =============================================
 // CONFIGURATION BASE DE DONNÉES
 // =============================================
-$host = 'localhost';
-$user = 'root';
-$pass = '';
-$db_name = 'agency_system';
+// Les identifiants sont dans config.php (non publié sur GitHub)
+if (!file_exists(__DIR__ . '/config.php')) {
+    die("Fichier config.php manquant : copiez config.example.php en config.php et renseignez vos identifiants MySQL.");
+}
+require __DIR__ . '/config.php';
 
 // Connexion directe à la base (InfinityFree interdit CREATE DATABASE)
 try {
