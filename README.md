@@ -48,8 +48,10 @@ PHP 7.4+ (PDO) · MySQL / MariaDB · HTML / CSS / JavaScript
 
 - `config.php` est ignoré par Git (voir `.gitignore`) : ne publiez jamais vos identifiants.
 - Les comptes de démonstration sont créés par le code : **changez leurs mots de passe** avant toute utilisation réelle.
+<img width="1366" height="720" alt="dashboard" src="https://github.com/user-attachments/assets/312a7f48-6fcb-43d2-8744-0965b682244c" />
+<img width="1366" height="720" alt="login" src="https://github.com/user-attachments/assets/61f5ee63-4852-40da-8a1c-b733c29b5f23" />
 
 ## Auteure
 
-**BOUNOUARA Farah**, étudiante à l'ENSTTIC.<img width="1366" height="679" alt="locations" src="https://github.com/user-attachments/assets/3cc85b6e-07ca-4555-9325-b0fb7166f337" />
+**BOUNOUARA Farah**, étudiante à l'ENSTTIC.
 
